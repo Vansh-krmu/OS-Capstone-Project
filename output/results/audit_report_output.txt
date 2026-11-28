@@ -1,0 +1,3 @@
+Analysis report saved to: /mnt/Storage/My Projects/OS-Simulator/output/results/analysis.md
+Charts saved to: /mnt/Storage/My Projects/OS-Simulator/output/charts
+Comparison tables saved to: /mnt/Storage/My Projects/OS-Simulator/output/results

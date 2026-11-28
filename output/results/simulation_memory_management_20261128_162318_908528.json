@@ -1,0 +1,248 @@
+{
+  "record_type": "simulation",
+  "category": "memory_management",
+  "dataset": "repeated-pages",
+  "created_at": "2026-11-28T16:23:18",
+  "results": [
+    {
+      "algorithm": "FIFO",
+      "reference_string": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "frame_count": 3,
+      "trace": [
+        {
+          "step": 1,
+          "requested_page": 1,
+          "frames": [
+            1,
+            null,
+            null
+          ],
+          "status": "FAULT",
+          "replaced_page": null
+        },
+        {
+          "step": 2,
+          "requested_page": 2,
+          "frames": [
+            1,
+            2,
+            null
+          ],
+          "status": "FAULT",
+          "replaced_page": null
+        },
+        {
+          "step": 3,
+          "requested_page": 3,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "FAULT",
+          "replaced_page": null
+        },
+        {
+          "step": 4,
+          "requested_page": 1,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 5,
+          "requested_page": 2,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 6,
+          "requested_page": 3,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 7,
+          "requested_page": 1,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 8,
+          "requested_page": 2,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 9,
+          "requested_page": 3,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        }
+      ],
+      "total_page_faults": 3,
+      "total_page_hits": 6,
+      "page_fault_rate": 0.3333333333333333,
+      "page_hit_rate": 0.6666666666666666
+    },
+    {
+      "algorithm": "LRU",
+      "reference_string": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "frame_count": 3,
+      "trace": [
+        {
+          "step": 1,
+          "requested_page": 1,
+          "frames": [
+            1,
+            null,
+            null
+          ],
+          "status": "FAULT",
+          "replaced_page": null
+        },
+        {
+          "step": 2,
+          "requested_page": 2,
+          "frames": [
+            1,
+            2,
+            null
+          ],
+          "status": "FAULT",
+          "replaced_page": null
+        },
+        {
+          "step": 3,
+          "requested_page": 3,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "FAULT",
+          "replaced_page": null
+        },
+        {
+          "step": 4,
+          "requested_page": 1,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 5,
+          "requested_page": 2,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 6,
+          "requested_page": 3,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 7,
+          "requested_page": 1,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 8,
+          "requested_page": 2,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        },
+        {
+          "step": 9,
+          "requested_page": 3,
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "status": "HIT",
+          "replaced_page": null
+        }
+      ],
+      "total_page_faults": 3,
+      "total_page_hits": 6,
+      "page_fault_rate": 0.3333333333333333,
+      "page_hit_rate": 0.6666666666666666
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+dataset,algorithm,initial_head,max_cylinder,servicing_order,total_head_movement_cylinders,average_head_movement_cylinders
+representative-queue,FCFS,53,199,"[98, 183, 37, 122, 14, 65, 67]",522,74.57142857142857
+representative-queue,SSTF,53,199,"[65, 67, 37, 14, 98, 122, 183]",236,33.714285714285715
+duplicates-and-head-match,FCFS,50,199,"[50, 50, 20, 180, 20, 49]",379,63.166666666666664
+duplicates-and-head-match,SSTF,50,199,"[50, 50, 49, 20, 20, 180]",190,31.666666666666668

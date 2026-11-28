@@ -1,0 +1,178 @@
+{
+  "record_type": "simulation",
+  "category": "disk_scheduling",
+  "dataset": "representative-queue",
+  "created_at": "2026-11-28T16:20:08",
+  "results": [
+    {
+      "algorithm": "FCFS",
+      "request_queue": [
+        98,
+        183,
+        37,
+        122,
+        14,
+        65,
+        67
+      ],
+      "initial_head": 53,
+      "max_cylinder": 199,
+      "servicing_order": [
+        98,
+        183,
+        37,
+        122,
+        14,
+        65,
+        67
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "requested_cylinder": 98,
+          "head_before": 53,
+          "head_after": 98,
+          "movement": 45
+        },
+        {
+          "step": 2,
+          "requested_cylinder": 183,
+          "head_before": 98,
+          "head_after": 183,
+          "movement": 85
+        },
+        {
+          "step": 3,
+          "requested_cylinder": 37,
+          "head_before": 183,
+          "head_after": 37,
+          "movement": 146
+        },
+        {
+          "step": 4,
+          "requested_cylinder": 122,
+          "head_before": 37,
+          "head_after": 122,
+          "movement": 85
+        },
+        {
+          "step": 5,
+          "requested_cylinder": 14,
+          "head_before": 122,
+          "head_after": 14,
+          "movement": 108
+        },
+        {
+          "step": 6,
+          "requested_cylinder": 65,
+          "head_before": 14,
+          "head_after": 65,
+          "movement": 51
+        },
+        {
+          "step": 7,
+          "requested_cylinder": 67,
+          "head_before": 65,
+          "head_after": 67,
+          "movement": 2
+        }
+      ],
+      "head_movements": [
+        45,
+        85,
+        146,
+        85,
+        108,
+        51,
+        2
+      ],
+      "total_head_movement": 522,
+      "average_head_movement_per_request": 74.57142857142857
+    },
+    {
+      "algorithm": "SSTF",
+      "request_queue": [
+        98,
+        183,
+        37,
+        122,
+        14,
+        65,
+        67
+      ],
+      "initial_head": 53,
+      "max_cylinder": 199,
+      "servicing_order": [
+        65,
+        67,
+        37,
+        14,
+        98,
+        122,
+        183
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "requested_cylinder": 65,
+          "head_before": 53,
+          "head_after": 65,
+          "movement": 12
+        },
+        {
+          "step": 2,
+          "requested_cylinder": 67,
+          "head_before": 65,
+          "head_after": 67,
+          "movement": 2
+        },
+        {
+          "step": 3,
+          "requested_cylinder": 37,
+          "head_before": 67,
+          "head_after": 37,
+          "movement": 30
+        },
+        {
+          "step": 4,
+          "requested_cylinder": 14,
+          "head_before": 37,
+          "head_after": 14,
+          "movement": 23
+        },
+        {
+          "step": 5,
+          "requested_cylinder": 98,
+          "head_before": 14,
+          "head_after": 98,
+          "movement": 84
+        },
+        {
+          "step": 6,
+          "requested_cylinder": 122,
+          "head_before": 98,
+          "head_after": 122,
+          "movement": 24
+        },
+        {
+          "step": 7,
+          "requested_cylinder": 183,
+          "head_before": 122,
+          "head_after": 183,
+          "movement": 61
+        }
+      ],
+      "head_movements": [
+        12,
+        2,
+        30,
+        23,
+        84,
+        24,
+        61
+      ],
+      "total_head_movement": 236,
+      "average_head_movement_per_request": 33.714285714285715
+    }
+  ]
+}

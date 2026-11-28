@@ -1,0 +1,7 @@
+dataset,algorithm,frame_count,total_page_faults,total_page_hits,page_fault_rate,page_hit_rate
+classic-fifo-lru-difference,FIFO,3,10,3,0.7692307692307693,0.23076923076923078
+classic-fifo-lru-difference,LRU,3,9,4,0.6923076923076923,0.3076923076923077
+repeated-pages,FIFO,3,3,6,0.3333333333333333,0.6666666666666666
+repeated-pages,LRU,3,3,6,0.3333333333333333,0.6666666666666666
+small-working-set,FIFO,3,6,3,0.6666666666666666,0.3333333333333333
+small-working-set,LRU,3,4,5,0.4444444444444444,0.5555555555555556

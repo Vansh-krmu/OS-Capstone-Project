@@ -1,0 +1,27 @@
+
+========================================================================
+                    OS RESOURCE MANAGEMENT SIMULATOR                    
+========================================================================
+[1] CPU Scheduling
+[2] Memory Management
+[3] Deadlock Management
+[4] Disk Scheduling
+[5] Generate Analysis Report
+[6] View Activity Logs
+[7] Run All Sample Simulations
+[0] Exit
+Select an option: 
+invalid choice '9'. Choose one of: 0, 1, 2, 3, 4, 5, 6, 7
+
+========================================================================
+                    OS RESOURCE MANAGEMENT SIMULATOR                    
+========================================================================
+[1] CPU Scheduling
+[2] Memory Management
+[3] Deadlock Management
+[4] Disk Scheduling
+[5] Generate Analysis Report
+[6] View Activity Logs
+[7] Run All Sample Simulations
+[0] Exit
+Select an option: Goodbye.

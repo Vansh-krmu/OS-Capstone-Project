@@ -1,0 +1,40 @@
+{
+  "datasets": [
+    {
+      "name": "safe-state",
+      "number_of_processes": 5,
+      "number_of_resources": 3,
+      "available": [3, 3, 2],
+      "maximum": [
+        [7, 5, 3],
+        [3, 2, 2],
+        [9, 0, 2],
+        [2, 2, 2],
+        [4, 3, 3]
+      ],
+      "allocation": [
+        [0, 1, 0],
+        [2, 0, 0],
+        [3, 0, 2],
+        [2, 1, 1],
+        [0, 0, 2]
+      ]
+    },
+    {
+      "name": "unsafe-state-not-confirmed-deadlock",
+      "number_of_processes": 3,
+      "number_of_resources": 3,
+      "available": [0, 0, 0],
+      "maximum": [
+        [1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1]
+      ],
+      "allocation": [
+        [1, 0, 0],
+        [0, 1, 0],
+        [0, 0, 1]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "datasets": [
+    {
+      "name": "representative-queue",
+      "request_queue": [98, 183, 37, 122, 14, 65, 67],
+      "initial_head": 53,
+      "max_cylinder": 199
+    },
+    {
+      "name": "duplicates-and-head-match",
+      "request_queue": [50, 50, 20, 180, 20, 49],
+      "initial_head": 50,
+      "max_cylinder": 199
+    }
+  ]
+}

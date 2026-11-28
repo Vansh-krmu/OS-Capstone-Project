@@ -1,0 +1,533 @@
+{
+  "record_type": "simulation",
+  "category": "cpu_scheduling",
+  "dataset": "processes.json (quantum=2)",
+  "created_at": "2026-11-28T15:24:50",
+  "results": [
+    {
+      "algorithm": "FCFS",
+      "processes": [
+        {
+          "process_id": "P1",
+          "arrival_time": 0,
+          "burst_time": 7,
+          "completion_time": 7,
+          "waiting_time": 0,
+          "turnaround_time": 7,
+          "response_time": 0
+        },
+        {
+          "process_id": "P2",
+          "arrival_time": 2,
+          "burst_time": 4,
+          "completion_time": 11,
+          "waiting_time": 5,
+          "turnaround_time": 9,
+          "response_time": 5
+        },
+        {
+          "process_id": "P3",
+          "arrival_time": 4,
+          "burst_time": 1,
+          "completion_time": 12,
+          "waiting_time": 7,
+          "turnaround_time": 8,
+          "response_time": 7
+        },
+        {
+          "process_id": "P4",
+          "arrival_time": 5,
+          "burst_time": 6,
+          "completion_time": 18,
+          "waiting_time": 7,
+          "turnaround_time": 13,
+          "response_time": 7
+        },
+        {
+          "process_id": "P5",
+          "arrival_time": 11,
+          "burst_time": 3,
+          "completion_time": 21,
+          "waiting_time": 7,
+          "turnaround_time": 10,
+          "response_time": 7
+        }
+      ],
+      "metrics": [
+        {
+          "process_id": "P1",
+          "arrival_time": 0,
+          "burst_time": 7,
+          "completion_time": 7,
+          "waiting_time": 0,
+          "turnaround_time": 7,
+          "response_time": 0
+        },
+        {
+          "process_id": "P2",
+          "arrival_time": 2,
+          "burst_time": 4,
+          "completion_time": 11,
+          "waiting_time": 5,
+          "turnaround_time": 9,
+          "response_time": 5
+        },
+        {
+          "process_id": "P3",
+          "arrival_time": 4,
+          "burst_time": 1,
+          "completion_time": 12,
+          "waiting_time": 7,
+          "turnaround_time": 8,
+          "response_time": 7
+        },
+        {
+          "process_id": "P4",
+          "arrival_time": 5,
+          "burst_time": 6,
+          "completion_time": 18,
+          "waiting_time": 7,
+          "turnaround_time": 13,
+          "response_time": 7
+        },
+        {
+          "process_id": "P5",
+          "arrival_time": 11,
+          "burst_time": 3,
+          "completion_time": 21,
+          "waiting_time": 7,
+          "turnaround_time": 10,
+          "response_time": 7
+        }
+      ],
+      "trace": [
+        {
+          "process_id": "P1",
+          "start_time": 0,
+          "end_time": 7,
+          "duration": 7
+        },
+        {
+          "process_id": "P2",
+          "start_time": 7,
+          "end_time": 11,
+          "duration": 4
+        },
+        {
+          "process_id": "P3",
+          "start_time": 11,
+          "end_time": 12,
+          "duration": 1
+        },
+        {
+          "process_id": "P4",
+          "start_time": 12,
+          "end_time": 18,
+          "duration": 6
+        },
+        {
+          "process_id": "P5",
+          "start_time": 18,
+          "end_time": 21,
+          "duration": 3
+        }
+      ],
+      "averages": {
+        "average_waiting_time": 5.2,
+        "average_turnaround_time": 9.4,
+        "average_response_time": 5.2
+      },
+      "input": [
+        {
+          "process_id": "P1",
+          "arrival_time": 0,
+          "burst_time": 7
+        },
+        {
+          "process_id": "P2",
+          "arrival_time": 2,
+          "burst_time": 4
+        },
+        {
+          "process_id": "P3",
+          "arrival_time": 4,
+          "burst_time": 1
+        },
+        {
+          "process_id": "P4",
+          "arrival_time": 5,
+          "burst_time": 6
+        },
+        {
+          "process_id": "P5",
+          "arrival_time": 11,
+          "burst_time": 3
+        }
+      ]
+    },
+    {
+      "algorithm": "SJF (Non-preemptive)",
+      "processes": [
+        {
+          "process_id": "P1",
+          "arrival_time": 0,
+          "burst_time": 7,
+          "completion_time": 7,
+          "waiting_time": 0,
+          "turnaround_time": 7,
+          "response_time": 0
+        },
+        {
+          "process_id": "P2",
+          "arrival_time": 2,
+          "burst_time": 4,
+          "completion_time": 12,
+          "waiting_time": 6,
+          "turnaround_time": 10,
+          "response_time": 6
+        },
+        {
+          "process_id": "P3",
+          "arrival_time": 4,
+          "burst_time": 1,
+          "completion_time": 8,
+          "waiting_time": 3,
+          "turnaround_time": 4,
+          "response_time": 3
+        },
+        {
+          "process_id": "P4",
+          "arrival_time": 5,
+          "burst_time": 6,
+          "completion_time": 21,
+          "waiting_time": 10,
+          "turnaround_time": 16,
+          "response_time": 10
+        },
+        {
+          "process_id": "P5",
+          "arrival_time": 11,
+          "burst_time": 3,
+          "completion_time": 15,
+          "waiting_time": 1,
+          "turnaround_time": 4,
+          "response_time": 1
+        }
+      ],
+      "metrics": [
+        {
+          "process_id": "P1",
+          "arrival_time": 0,
+          "burst_time": 7,
+          "completion_time": 7,
+          "waiting_time": 0,
+          "turnaround_time": 7,
+          "response_time": 0
+        },
+        {
+          "process_id": "P2",
+          "arrival_time": 2,
+          "burst_time": 4,
+          "completion_time": 12,
+          "waiting_time": 6,
+          "turnaround_time": 10,
+          "response_time": 6
+        },
+        {
+          "process_id": "P3",
+          "arrival_time": 4,
+          "burst_time": 1,
+          "completion_time": 8,
+          "waiting_time": 3,
+          "turnaround_time": 4,
+          "response_time": 3
+        },
+        {
+          "process_id": "P4",
+          "arrival_time": 5,
+          "burst_time": 6,
+          "completion_time": 21,
+          "waiting_time": 10,
+          "turnaround_time": 16,
+          "response_time": 10
+        },
+        {
+          "process_id": "P5",
+          "arrival_time": 11,
+          "burst_time": 3,
+          "completion_time": 15,
+          "waiting_time": 1,
+          "turnaround_time": 4,
+          "response_time": 1
+        }
+      ],
+      "trace": [
+        {
+          "process_id": "P1",
+          "start_time": 0,
+          "end_time": 7,
+          "duration": 7
+        },
+        {
+          "process_id": "P3",
+          "start_time": 7,
+          "end_time": 8,
+          "duration": 1
+        },
+        {
+          "process_id": "P2",
+          "start_time": 8,
+          "end_time": 12,
+          "duration": 4
+        },
+        {
+          "process_id": "P5",
+          "start_time": 12,
+          "end_time": 15,
+          "duration": 3
+        },
+        {
+          "process_id": "P4",
+          "start_time": 15,
+          "end_time": 21,
+          "duration": 6
+        }
+      ],
+      "averages": {
+        "average_waiting_time": 4.0,
+        "average_turnaround_time": 8.2,
+        "average_response_time": 4.0
+      },
+      "input": [
+        {
+          "process_id": "P1",
+          "arrival_time": 0,
+          "burst_time": 7
+        },
+        {
+          "process_id": "P2",
+          "arrival_time": 2,
+          "burst_time": 4
+        },
+        {
+          "process_id": "P3",
+          "arrival_time": 4,
+          "burst_time": 1
+        },
+        {
+          "process_id": "P4",
+          "arrival_time": 5,
+          "burst_time": 6
+        },
+        {
+          "process_id": "P5",
+          "arrival_time": 11,
+          "burst_time": 3
+        }
+      ]
+    },
+    {
+      "algorithm": "Round Robin",
+      "processes": [
+        {
+          "process_id": "P1",
+          "arrival_time": 0,
+          "burst_time": 7,
+          "completion_time": 18,
+          "waiting_time": 11,
+          "turnaround_time": 18,
+          "response_time": 0
+        },
+        {
+          "process_id": "P2",
+          "arrival_time": 2,
+          "burst_time": 4,
+          "completion_time": 9,
+          "waiting_time": 3,
+          "turnaround_time": 7,
+          "response_time": 0
+        },
+        {
+          "process_id": "P3",
+          "arrival_time": 4,
+          "burst_time": 1,
+          "completion_time": 7,
+          "waiting_time": 2,
+          "turnaround_time": 3,
+          "response_time": 2
+        },
+        {
+          "process_id": "P4",
+          "arrival_time": 5,
+          "burst_time": 6,
+          "completion_time": 21,
+          "waiting_time": 10,
+          "turnaround_time": 16,
+          "response_time": 4
+        },
+        {
+          "process_id": "P5",
+          "arrival_time": 11,
+          "burst_time": 3,
+          "completion_time": 19,
+          "waiting_time": 5,
+          "turnaround_time": 8,
+          "response_time": 2
+        }
+      ],
+      "metrics": [
+        {
+          "process_id": "P1",
+          "arrival_time": 0,
+          "burst_time": 7,
+          "completion_time": 18,
+          "waiting_time": 11,
+          "turnaround_time": 18,
+          "response_time": 0
+        },
+        {
+          "process_id": "P2",
+          "arrival_time": 2,
+          "burst_time": 4,
+          "completion_time": 9,
+          "waiting_time": 3,
+          "turnaround_time": 7,
+          "response_time": 0
+        },
+        {
+          "process_id": "P3",
+          "arrival_time": 4,
+          "burst_time": 1,
+          "completion_time": 7,
+          "waiting_time": 2,
+          "turnaround_time": 3,
+          "response_time": 2
+        },
+        {
+          "process_id": "P4",
+          "arrival_time": 5,
+          "burst_time": 6,
+          "completion_time": 21,
+          "waiting_time": 10,
+          "turnaround_time": 16,
+          "response_time": 4
+        },
+        {
+          "process_id": "P5",
+          "arrival_time": 11,
+          "burst_time": 3,
+          "completion_time": 19,
+          "waiting_time": 5,
+          "turnaround_time": 8,
+          "response_time": 2
+        }
+      ],
+      "trace": [
+        {
+          "process_id": "P1",
+          "start_time": 0,
+          "end_time": 2,
+          "duration": 2
+        },
+        {
+          "process_id": "P2",
+          "start_time": 2,
+          "end_time": 4,
+          "duration": 2
+        },
+        {
+          "process_id": "P1",
+          "start_time": 4,
+          "end_time": 6,
+          "duration": 2
+        },
+        {
+          "process_id": "P3",
+          "start_time": 6,
+          "end_time": 7,
+          "duration": 1
+        },
+        {
+          "process_id": "P2",
+          "start_time": 7,
+          "end_time": 9,
+          "duration": 2
+        },
+        {
+          "process_id": "P4",
+          "start_time": 9,
+          "end_time": 11,
+          "duration": 2
+        },
+        {
+          "process_id": "P1",
+          "start_time": 11,
+          "end_time": 13,
+          "duration": 2
+        },
+        {
+          "process_id": "P5",
+          "start_time": 13,
+          "end_time": 15,
+          "duration": 2
+        },
+        {
+          "process_id": "P4",
+          "start_time": 15,
+          "end_time": 17,
+          "duration": 2
+        },
+        {
+          "process_id": "P1",
+          "start_time": 17,
+          "end_time": 18,
+          "duration": 1
+        },
+        {
+          "process_id": "P5",
+          "start_time": 18,
+          "end_time": 19,
+          "duration": 1
+        },
+        {
+          "process_id": "P4",
+          "start_time": 19,
+          "end_time": 21,
+          "duration": 2
+        }
+      ],
+      "averages": {
+        "average_waiting_time": 6.2,
+        "average_turnaround_time": 10.4,
+        "average_response_time": 1.6
+      },
+      "input": [
+        {
+          "process_id": "P1",
+          "arrival_time": 0,
+          "burst_time": 7
+        },
+        {
+          "process_id": "P2",
+          "arrival_time": 2,
+          "burst_time": 4
+        },
+        {
+          "process_id": "P3",
+          "arrival_time": 4,
+          "burst_time": 1
+        },
+        {
+          "process_id": "P4",
+          "arrival_time": 5,
+          "burst_time": 6
+        },
+        {
+          "process_id": "P5",
+          "arrival_time": 11,
+          "burst_time": 3
+        }
+      ]
+    }
+  ]
+}

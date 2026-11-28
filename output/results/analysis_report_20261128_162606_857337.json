@@ -1,0 +1,211 @@
+{
+  "report_type": "os_resource_management_analysis",
+  "generated_at": "2026-11-28T16:26:06",
+  "simulation_count": 8,
+  "categories": {
+    "cpu_scheduling": {
+      "runs": 1,
+      "results": [
+        {
+          "dataset": "processes.json (quantum=2)",
+          "created_at": "2026-11-28T16:23:18",
+          "algorithms": [
+            {
+              "algorithm": "FCFS",
+              "averages": {
+                "average_waiting_time": 5.2,
+                "average_turnaround_time": 9.4,
+                "average_response_time": 5.2
+              }
+            },
+            {
+              "algorithm": "SJF (Non-preemptive)",
+              "averages": {
+                "average_waiting_time": 4.0,
+                "average_turnaround_time": 8.2,
+                "average_response_time": 4.0
+              }
+            },
+            {
+              "algorithm": "Round Robin",
+              "averages": {
+                "average_waiting_time": 6.2,
+                "average_turnaround_time": 10.4,
+                "average_response_time": 1.6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "deadlock_management": {
+      "runs": 2,
+      "results": [
+        {
+          "dataset": "safe-state",
+          "created_at": "2026-11-28T16:23:18",
+          "algorithms": [
+            {
+              "algorithm": "Unknown",
+              "system_state": "SAFE",
+              "safe_sequence": [
+                "P1",
+                "P3",
+                "P4",
+                "P0",
+                "P2"
+              ]
+            }
+          ]
+        },
+        {
+          "dataset": "unsafe-state-not-confirmed-deadlock",
+          "created_at": "2026-11-28T16:23:18",
+          "algorithms": [
+            {
+              "algorithm": "Unknown",
+              "system_state": "UNSAFE",
+              "safe_sequence": []
+            }
+          ]
+        }
+      ]
+    },
+    "disk_scheduling": {
+      "runs": 2,
+      "results": [
+        {
+          "dataset": "representative-queue",
+          "created_at": "2026-11-28T16:23:18",
+          "algorithms": [
+            {
+              "algorithm": "FCFS",
+              "total_head_movement": 522,
+              "average_head_movement_per_request": 74.57142857142857,
+              "servicing_order": [
+                98,
+                183,
+                37,
+                122,
+                14,
+                65,
+                67
+              ]
+            },
+            {
+              "algorithm": "SSTF",
+              "total_head_movement": 236,
+              "average_head_movement_per_request": 33.714285714285715,
+              "servicing_order": [
+                65,
+                67,
+                37,
+                14,
+                98,
+                122,
+                183
+              ]
+            }
+          ]
+        },
+        {
+          "dataset": "duplicates-and-head-match",
+          "created_at": "2026-11-28T16:23:18",
+          "algorithms": [
+            {
+              "algorithm": "FCFS",
+              "total_head_movement": 379,
+              "average_head_movement_per_request": 63.166666666666664,
+              "servicing_order": [
+                50,
+                50,
+                20,
+                180,
+                20,
+                49
+              ]
+            },
+            {
+              "algorithm": "SSTF",
+              "total_head_movement": 190,
+              "average_head_movement_per_request": 31.666666666666668,
+              "servicing_order": [
+                50,
+                50,
+                49,
+                20,
+                20,
+                180
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "memory_management": {
+      "runs": 3,
+      "results": [
+        {
+          "dataset": "classic-fifo-lru-difference",
+          "created_at": "2026-11-28T16:23:18",
+          "algorithms": [
+            {
+              "algorithm": "FIFO",
+              "total_page_faults": 10,
+              "total_page_hits": 3,
+              "page_fault_rate": 0.7692307692307693,
+              "page_hit_rate": 0.23076923076923078
+            },
+            {
+              "algorithm": "LRU",
+              "total_page_faults": 9,
+              "total_page_hits": 4,
+              "page_fault_rate": 0.6923076923076923,
+              "page_hit_rate": 0.3076923076923077
+            }
+          ]
+        },
+        {
+          "dataset": "repeated-pages",
+          "created_at": "2026-11-28T16:23:18",
+          "algorithms": [
+            {
+              "algorithm": "FIFO",
+              "total_page_faults": 3,
+              "total_page_hits": 6,
+              "page_fault_rate": 0.3333333333333333,
+              "page_hit_rate": 0.6666666666666666
+            },
+            {
+              "algorithm": "LRU",
+              "total_page_faults": 3,
+              "total_page_hits": 6,
+              "page_fault_rate": 0.3333333333333333,
+              "page_hit_rate": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "dataset": "small-working-set",
+          "created_at": "2026-11-28T16:23:18",
+          "algorithms": [
+            {
+              "algorithm": "FIFO",
+              "total_page_faults": 6,
+              "total_page_hits": 3,
+              "page_fault_rate": 0.6666666666666666,
+              "page_hit_rate": 0.3333333333333333
+            },
+            {
+              "algorithm": "LRU",
+              "total_page_faults": 4,
+              "total_page_hits": 5,
+              "page_fault_rate": 0.4444444444444444,
+              "page_hit_rate": 0.5555555555555556
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

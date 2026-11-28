@@ -1,0 +1,57 @@
+test_allocation_exceeding_maximum_is_rejected (test_deadlock.DeadlockTests.test_allocation_exceeding_maximum_is_rejected) ... ok
+test_deadlock_dataset_contains_safe_and_unsafe_cases (test_deadlock.DeadlockTests.test_deadlock_dataset_contains_safe_and_unsafe_cases) ... ok
+test_invalid_matrix_column_count_is_rejected (test_deadlock.DeadlockTests.test_invalid_matrix_column_count_is_rejected) ... ok
+test_invalid_matrix_row_count_is_rejected (test_deadlock.DeadlockTests.test_invalid_matrix_row_count_is_rejected) ... ok
+test_missing_and_malformed_deadlock_datasets (test_deadlock.DeadlockTests.test_missing_and_malformed_deadlock_datasets) ... ok
+test_need_matrix_is_maximum_minus_allocation (test_deadlock.DeadlockTests.test_need_matrix_is_maximum_minus_allocation) ... ok
+test_negative_resource_value_is_rejected (test_deadlock.DeadlockTests.test_negative_resource_value_is_rejected) ... ok
+test_safe_resource_allocation_has_expected_sequence (test_deadlock.DeadlockTests.test_safe_resource_allocation_has_expected_sequence) ... ok
+test_unsafe_resource_allocation_has_no_safe_sequence (test_deadlock.DeadlockTests.test_unsafe_resource_allocation_has_no_safe_sequence) ... ok
+test_zero_resource_count_is_rejected (test_deadlock.DeadlockTests.test_zero_resource_count_is_rejected) ... ok
+test_all_sample_datasets_load (test_integration.IntegrationTests.test_all_sample_datasets_load) ... ok
+test_cli_invalid_choice_recovers_without_traceback (test_integration.IntegrationTests.test_cli_invalid_choice_recovers_without_traceback) ... ok
+test_invalid_menu_choice_raises_clear_error (test_integration.IntegrationTests.test_invalid_menu_choice_raises_clear_error) ... ok
+test_main_help_command_succeeds (test_integration.IntegrationTests.test_main_help_command_succeeds) ... ok
+test_main_invalid_choice_recovers_to_exit (test_integration.IntegrationTests.test_main_invalid_choice_recovers_to_exit) ... ok
+test_report_generation_writes_markdown_csv_and_png (test_integration.IntegrationTests.test_report_generation_writes_markdown_csv_and_png) ... ok
+test_saved_record_round_trip_is_json_serializable (test_integration.IntegrationTests.test_saved_record_round_trip_is_json_serializable) ... ok
+test_empty_reference_string_is_rejected (test_memory.MemoryTests.test_empty_reference_string_is_rejected) ... ok
+test_fault_and_hit_rates_are_calculated (test_memory.MemoryTests.test_fault_and_hit_rates_are_calculated) ... ok
+test_fifo_classic_fault_count (test_memory.MemoryTests.test_fifo_classic_fault_count) ... ok
+test_invalid_negative_page_is_rejected (test_memory.MemoryTests.test_invalid_negative_page_is_rejected) ... ok
+test_lru_classic_fault_count (test_memory.MemoryTests.test_lru_classic_fault_count) ... ok
+test_malformed_memory_dataset_is_reported (test_memory.MemoryTests.test_malformed_memory_dataset_is_reported) ... ok
+test_memory_dataset_loading_and_missing_file (test_memory.MemoryTests.test_memory_dataset_loading_and_missing_file) ... ok
+test_memory_trace_records_replacement (test_memory.MemoryTests.test_memory_trace_records_replacement) ... ok
+test_repeated_page_requests_are_hits_after_first_fault (test_memory.MemoryTests.test_repeated_page_requests_are_hits_after_first_fault) ... ok
+test_single_memory_frame (test_memory.MemoryTests.test_single_memory_frame) ... ok
+test_zero_memory_frames_are_rejected (test_memory.MemoryTests.test_zero_memory_frames_are_rejected) ... ok
+test_cpu_idle_period_is_present_in_trace (test_scheduling.SchedulingTests.test_cpu_idle_period_is_present_in_trace) ... ok
+test_duplicate_process_ids_are_rejected (test_scheduling.SchedulingTests.test_duplicate_process_ids_are_rejected) ... ok
+test_empty_process_list_is_rejected (test_scheduling.SchedulingTests.test_empty_process_list_is_rejected) ... ok
+test_fcfs_metrics_are_independently_calculated (test_scheduling.SchedulingTests.test_fcfs_metrics_are_independently_calculated) ... ok
+test_malformed_process_dataset_is_reported (test_scheduling.SchedulingTests.test_malformed_process_dataset_is_reported) ... ok
+test_missing_process_dataset_is_reported (test_scheduling.SchedulingTests.test_missing_process_dataset_is_reported) ... ok
+test_negative_burst_time_is_rejected (test_scheduling.SchedulingTests.test_negative_burst_time_is_rejected) ... ok
+test_process_dataset_loads_expected_records (test_scheduling.SchedulingTests.test_process_dataset_loads_expected_records) ... ok
+test_round_robin_handles_arrival_at_slice_boundary (test_scheduling.SchedulingTests.test_round_robin_handles_arrival_at_slice_boundary) ... ok
+test_round_robin_metrics_with_quantum_two (test_scheduling.SchedulingTests.test_round_robin_metrics_with_quantum_two) ... ok
+test_simultaneous_arrivals_use_original_order_on_sjf_tie (test_scheduling.SchedulingTests.test_simultaneous_arrivals_use_original_order_on_sjf_tie) ... ok
+test_single_process_has_zero_wait_and_response (test_scheduling.SchedulingTests.test_single_process_has_zero_wait_and_response) ... ok
+test_sjf_selects_shortest_ready_job (test_scheduling.SchedulingTests.test_sjf_selects_shortest_ready_job) ... ok
+test_zero_round_robin_quantum_is_rejected (test_scheduling.SchedulingTests.test_zero_round_robin_quantum_is_rejected) ... ok
+test_duplicate_requests_and_initial_head_are_serviced (test_storage.StorageTests.test_duplicate_requests_and_initial_head_are_serviced) ... ok
+test_empty_request_queue_is_rejected (test_storage.StorageTests.test_empty_request_queue_is_rejected) ... ok
+test_fcfs_head_movement_is_independently_calculated (test_storage.StorageTests.test_fcfs_head_movement_is_independently_calculated) ... ok
+test_missing_and_malformed_disk_datasets (test_storage.StorageTests.test_missing_and_malformed_disk_datasets) ... ok
+test_negative_cylinder_is_rejected (test_storage.StorageTests.test_negative_cylinder_is_rejected) ... ok
+test_out_of_range_cylinder_is_rejected (test_storage.StorageTests.test_out_of_range_cylinder_is_rejected) ... ok
+test_single_disk_request (test_storage.StorageTests.test_single_disk_request) ... ok
+test_sstf_equal_distance_uses_original_request_order (test_storage.StorageTests.test_sstf_equal_distance_uses_original_request_order) ... ok
+test_sstf_head_movement_and_order (test_storage.StorageTests.test_sstf_head_movement_and_order) ... ok
+test_process_record_can_be_created (test_structure.ProjectStructureTests.test_process_record_can_be_created) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 3.349s
+
+OK

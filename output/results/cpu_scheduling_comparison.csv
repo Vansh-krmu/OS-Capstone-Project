@@ -1,0 +1,4 @@
+dataset,algorithm,average_waiting_time_units,average_turnaround_time_units,average_response_time_units
+processes.json (quantum=2),FCFS,5.2,9.4,5.2
+processes.json (quantum=2),SJF (Non-preemptive),4.0,8.2,4.0
+processes.json (quantum=2),Round Robin,6.2,10.4,1.6

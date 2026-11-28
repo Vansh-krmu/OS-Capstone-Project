@@ -1,0 +1,21 @@
+
+========================================================================
+                     RUNNING ALL SAMPLE SIMULATIONS                     
+========================================================================
+
+Results saved to: /mnt/Storage/My Projects/OS-Simulator/output/results/simulation_cpu_scheduling_20261128_152450_755365.json
+
+Results saved to: /mnt/Storage/My Projects/OS-Simulator/output/results/simulation_memory_management_20261128_152450_777003.json
+
+Results saved to: /mnt/Storage/My Projects/OS-Simulator/output/results/simulation_memory_management_20261128_152450_777671.json
+
+Results saved to: /mnt/Storage/My Projects/OS-Simulator/output/results/simulation_memory_management_20261128_152450_778286.json
+
+Results saved to: /mnt/Storage/My Projects/OS-Simulator/output/results/simulation_deadlock_management_20261128_152450_779233.json
+
+Results saved to: /mnt/Storage/My Projects/OS-Simulator/output/results/simulation_deadlock_management_20261128_152450_779673.json
+
+Results saved to: /mnt/Storage/My Projects/OS-Simulator/output/results/simulation_disk_scheduling_20261128_152450_780306.json
+
+Results saved to: /mnt/Storage/My Projects/OS-Simulator/output/results/simulation_disk_scheduling_20261128_152450_780732.json
+All sample simulations completed.

@@ -1,0 +1,330 @@
+{
+  "record_type": "simulation",
+  "category": "deadlock_management",
+  "dataset": "safe-state",
+  "created_at": "2026-11-28T14:58:20",
+  "results": [
+    {
+      "is_safe": true,
+      "safe": true,
+      "system_state": "SAFE",
+      "deadlock_confirmed": false,
+      "deadlock_status": "No deadlock is confirmed by the safety check",
+      "process_count": 5,
+      "resource_count": 3,
+      "allocation": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "maximum": [
+        [
+          7,
+          5,
+          3
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          9,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ]
+      ],
+      "need": [
+        [
+          7,
+          4,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "available": [
+        3,
+        3,
+        2
+      ],
+      "final_work": [
+        10,
+        5,
+        7
+      ],
+      "safe_sequence": [
+        "P1",
+        "P3",
+        "P4",
+        "P0",
+        "P2"
+      ],
+      "unfinished_processes": [],
+      "trace": [
+        {
+          "step": 1,
+          "process": "P1",
+          "need": [
+            1,
+            2,
+            2
+          ],
+          "work_before": [
+            3,
+            3,
+            2
+          ],
+          "work_after": [
+            5,
+            3,
+            2
+          ],
+          "status": "CAN FINISH",
+          "message": "P1 can finish; release its allocated resources"
+        },
+        {
+          "step": 2,
+          "process": "P3",
+          "need": [
+            0,
+            1,
+            1
+          ],
+          "work_before": [
+            5,
+            3,
+            2
+          ],
+          "work_after": [
+            7,
+            4,
+            3
+          ],
+          "status": "CAN FINISH",
+          "message": "P3 can finish; release its allocated resources"
+        },
+        {
+          "step": 3,
+          "process": "P4",
+          "need": [
+            4,
+            3,
+            1
+          ],
+          "work_before": [
+            7,
+            4,
+            3
+          ],
+          "work_after": [
+            7,
+            4,
+            5
+          ],
+          "status": "CAN FINISH",
+          "message": "P4 can finish; release its allocated resources"
+        },
+        {
+          "step": 4,
+          "process": "P0",
+          "need": [
+            7,
+            4,
+            3
+          ],
+          "work_before": [
+            7,
+            4,
+            5
+          ],
+          "work_after": [
+            7,
+            5,
+            5
+          ],
+          "status": "CAN FINISH",
+          "message": "P0 can finish; release its allocated resources"
+        },
+        {
+          "step": 5,
+          "process": "P2",
+          "need": [
+            6,
+            0,
+            0
+          ],
+          "work_before": [
+            7,
+            5,
+            5
+          ],
+          "work_after": [
+            10,
+            5,
+            7
+          ],
+          "status": "CAN FINISH",
+          "message": "P2 can finish; release its allocated resources"
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "process": "P1",
+          "need": [
+            1,
+            2,
+            2
+          ],
+          "work_before": [
+            3,
+            3,
+            2
+          ],
+          "work_after": [
+            5,
+            3,
+            2
+          ],
+          "status": "CAN FINISH",
+          "message": "P1 can finish; release its allocated resources"
+        },
+        {
+          "step": 2,
+          "process": "P3",
+          "need": [
+            0,
+            1,
+            1
+          ],
+          "work_before": [
+            5,
+            3,
+            2
+          ],
+          "work_after": [
+            7,
+            4,
+            3
+          ],
+          "status": "CAN FINISH",
+          "message": "P3 can finish; release its allocated resources"
+        },
+        {
+          "step": 3,
+          "process": "P4",
+          "need": [
+            4,
+            3,
+            1
+          ],
+          "work_before": [
+            7,
+            4,
+            3
+          ],
+          "work_after": [
+            7,
+            4,
+            5
+          ],
+          "status": "CAN FINISH",
+          "message": "P4 can finish; release its allocated resources"
+        },
+        {
+          "step": 4,
+          "process": "P0",
+          "need": [
+            7,
+            4,
+            3
+          ],
+          "work_before": [
+            7,
+            4,
+            5
+          ],
+          "work_after": [
+            7,
+            5,
+            5
+          ],
+          "status": "CAN FINISH",
+          "message": "P0 can finish; release its allocated resources"
+        },
+        {
+          "step": 5,
+          "process": "P2",
+          "need": [
+            6,
+            0,
+            0
+          ],
+          "work_before": [
+            7,
+            5,
+            5
+          ],
+          "work_after": [
+            10,
+            5,
+            7
+          ],
+          "status": "CAN FINISH",
+          "message": "P2 can finish; release its allocated resources"
+        }
+      ]
+    }
+  ]
+}
